@@ -1,0 +1,26 @@
+Mi-Juego/
+│ index.html            ← Índice / menú del juego
+│ juego/<a href="juego/index.html">▶️ Entrar al juego</a>
+│   index.html          ← Juego principal
+│   imagenes/<style>
+  .boton {
+    display: inline-block;
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  .boton:hover { background-color: #45a049; }
+</style>
+│     fondo1.png
+│     fondo2.png
+│     fondo3.png
+│     personaje1.png
+│   sonidos/
+│     creepy-noise.mp3
